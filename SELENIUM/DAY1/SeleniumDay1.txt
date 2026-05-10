@@ -1,0 +1,18 @@
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class BaseClass {
+
+	
+	public static WebDriver driver=null;
+	
+	public static void openbrowser(String browser)
+	{
+		//Invoke
+		if(browser.equalsIgnoreCase("Chrome"))
+		{
+			driver=new ChromeDriver();
+		}
+	}
+
+}
